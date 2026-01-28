@@ -1,0 +1,9 @@
+{
+  "name": "DilSe - AI-Powered Dating Disruptor",
+  "description": "A revolutionary dating experience for the Indian market, featuring an AI Wingman, voice-first profiles, and Google Maps-integrated date planning to drive 100x higher conversions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
